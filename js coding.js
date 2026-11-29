@@ -150,27 +150,27 @@ console.log(data);
 
 /*16. Palindrome Check
 Example: isPalindrome("madam") → true.*/
-// let arr='madam'
-// let revers="";
-// for(let i=0;i<arr.length;i++){
-//     revers=arr[i]+revers
-// }
-//     if(revers==arr){
-//         console.log(true);
+let arr='madam'
+let revers="";
+for(let i=0;i<arr.length;i++){
+    revers=arr[i]+revers
+}
+    if(revers==arr){
+        console.log(true);
         
-//     }else{
-//         console.log(false);
-// }
-// console.log(revers);
+    }else{
+        console.log(false);
+}
+console.log(revers);
 
 
 
 /*17. Factorial (Recursion)
 Example: factorial(5) → 120.*/
-// let fact=1;
-// for(let i=1;i<=5;i++){
-//     fact=fact*i
-// }console.log(fact);
+let fact=1;
+for(let i=1;i<=5;i++){
+    fact=fact*i
+}console.log(fact);
 
 
 /*18. Fibonacci Sequence
