@@ -175,28 +175,28 @@ for(let i=1;i<=5;i++){
 
 /*18. Fibonacci Sequence
 Example: fibonacci(5) → [0,1,1,2,3].*/
-// let a=0;
-// let b=1;
-// for(let i=0;i<=5;i++){
-//     console.log(a);
-//     let c=a+b;
-//     a=b;
-//     b=c;
-// }
+let a=0;
+let b=1;
+for(let i=0;i<=5;i++){
+    console.log(a);
+    let c=a+b;
+    a=b;
+    b=c;
+}
     
 
 /*19. Array Intersection
 Example: intersection([1,2,3],[2,3,4]) → [2,3].*/
 
-// let arr1 = [1, 2, 3];
-// let arr2=[2,3,4];
-// let result=[];
-// for(let i=0;i<arr1.length;i++){
-//     if(arr2.includes(arr1[i])){
-//         result.push(arr1[i])
-//     }
-// }
-//     console.log(result);
+let arr1 = [1, 2, 3];
+let arr2=[2,3,4];
+let result=[];
+for(let i=0;i<arr1.length;i++){
+    if(arr2.includes(arr1[i])){
+        result.push(arr1[i])
+    }
+}
+    console.log(result);
     
 
 
