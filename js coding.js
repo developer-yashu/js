@@ -271,30 +271,30 @@ Example: reverseInt(1234) → 4321.*/
 /*27. Count Words in String
 Example: "The quick brown fox" → 4.*/
 
-// let str = "The quick brown fox";
-// let arr=str.split(" ");
-// let count=0;
-// for(let i=0;i<arr.length;i++){
-//     count++
-// }console.log(count);
+let str = "The quick brown fox";
+let arr=str.split(" ");
+let count=0;
+for(let i=0;i<arr.length;i++){
+    count++
+}console.log(count);
 
 
 /*30. Frequency of Array Elements
 Example: [1,2,2,3,3,3] → {1:1,2:2,3:3}.*/
 
-// let arr = [1,2,2,3,3,3];
-// let freq = {};
+let arr = [1,2,2,3,3,3];
+let freq = {};
 
-// for(let i=0;i<arr.length;i++){
-//     let data=arr[i]
-//     if(freq[data]){
-//         freq[data]+=1;
-//     }
-//     else{
-//         freq[data]=1
-//     }
-// }
-// console.log(freq);
+for(let i=0;i<arr.length;i++){
+    let data=arr[i]
+    if(freq[data]){
+        freq[data]+=1;
+    }
+    else{
+        freq[data]=1
+    }
+}
+console.log(freq);
 
 
 
