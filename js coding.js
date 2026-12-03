@@ -258,13 +258,13 @@ console.log(Second);  //9
  /*24. Reverse Integer
 Example: reverseInt(1234) → 4321.*/
 
-// let reverseInt=1234
-// let arr=reverseInt.toString();
-// let revers="";
-// for(let i=0;i<arr.length;i++){
-//     revers=arr[i]+revers
-// }
-// console.log(revers);
+let reverseInt=1234
+let arr=reverseInt.toString();
+let revers="";
+for(let i=0;i<arr.length;i++){
+    revers=arr[i]+revers
+}
+console.log(revers);
 
 
 
